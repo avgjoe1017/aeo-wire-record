@@ -1,0 +1,31 @@
+{
+ "name": "aeo-wire-record",
+ "title": "The AEO Wire record — the AI-search industry, dated and sourced",
+ "version": "1",
+ "license": "CC-BY-4.0",
+ "attribution": "AEO Wire, anythingengineoptimization.com",
+ "homepage": "https://anythingengineoptimization.com/dataset/",
+ "modified": "2026-11-27T14:47:11.658Z",
+ "counts": {
+  "items": 558,
+  "figures": 250,
+  "claims": 13,
+  "cases": 25,
+  "regulatory_actions": 10,
+  "terms": 23,
+  "entities": 25
+ },
+ "files": {
+  "items": "https://anythingengineoptimization.com/dataset/items.jsonl",
+  "numbers": "https://anythingengineoptimization.com/dataset/numbers.jsonl",
+  "state": "https://anythingengineoptimization.com/dataset/state.jsonl",
+  "docket": "https://anythingengineoptimization.com/dataset/docket.jsonl",
+  "glossary": "https://anythingengineoptimization.com/dataset/glossary.jsonl",
+  "entities": "https://anythingengineoptimization.com/dataset/entities.jsonl",
+  "graph": "https://anythingengineoptimization.com/dataset/graph.jsonl",
+  "changes": "https://anythingengineoptimization.com/dataset/changes.jsonl"
+ },
+ "card": "https://anythingengineoptimization.com/dataset/README.md",
+ "skill": "https://anythingengineoptimization.com/skills/aeo-wire/SKILL.md",
+ "mcp": "https://anythingengineoptimization.com/mcp"
+}
