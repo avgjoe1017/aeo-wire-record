@@ -274,6 +274,12 @@
 {"kind":"edge","from":"term:ai-overviews-opt-out","rel":"cites","to":"item:2026-08-31-search-console-s-ai-overviews-opt-out-control-rolls-out-to-all-sites"}
 {"kind":"edge","from":"term:ai-overviews-opt-out","rel":"cites","to":"item:2026-07-28-google-s-ai-opt-out-setting-may-cost-publishers-top-stories-placement"}
 {"kind":"edge","from":"term:ai-overviews-opt-out","rel":"cites","to":"item:2026-08-01-uk-s-cma-orders-google-to-give-publishers-ai-opt-out-and-attribution"}
+{"title":"Google brings Gemini Helium to AI Mode for AI Pro and Ultra subscribers","published":"2026-12-18T16:46:36.514Z","source":"Google Keyword Blog","source_url":"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/","item_kind":"item","url":"https://anythingengineoptimization.com/item/2026-12-18-google-brings-gemini-helium-to-ai-mode-for-ai-pro-and-ultra/","kind":"node","id":"item:2026-12-18-google-brings-gemini-helium-to-ai-mode-for-ai-pro-and-ultra","type":"Item"}
+{"kind":"edge","from":"item:2026-12-18-google-brings-gemini-helium-to-ai-mode-for-ai-pro-and-ultra","rel":"in_lane","to":"lane:google-search"}
+{"kind":"edge","from":"item:2026-12-18-google-brings-gemini-helium-to-ai-mode-for-ai-pro-and-ultra","rel":"in_lane","to":"lane:engines"}
+{"kind":"edge","from":"item:2026-12-18-google-brings-gemini-helium-to-ai-mode-for-ai-pro-and-ultra","rel":"about","to":"entity:ai-mode"}
+{"kind":"edge","from":"item:2026-12-18-google-brings-gemini-helium-to-ai-mode-for-ai-pro-and-ultra","rel":"about","to":"entity:gemini"}
+{"kind":"edge","from":"item:2026-12-18-google-brings-gemini-helium-to-ai-mode-for-ai-pro-and-ultra","rel":"about","to":"entity:google"}
 {"title":"Profound: ChatGPT asks users a personal question in 19% of commercial-intent answers, Gemini in 7%","published":"2026-12-17T23:01:23.345Z","source":"Profound","source_url":"https://www.tryprofound.com/blog/answer-engines-ask-questions-while-they-recommend","item_kind":"item","url":"https://anythingengineoptimization.com/item/2026-12-17-profound-chatgpt-asks-users-a-personal-question-in-19-of-commercial/","kind":"node","id":"item:2026-12-17-profound-chatgpt-asks-users-a-personal-question-in-19-of-commercial","type":"Item"}
 {"kind":"edge","from":"item:2026-12-17-profound-chatgpt-asks-users-a-personal-question-in-19-of-commercial","rel":"in_lane","to":"lane:research"}
 {"kind":"edge","from":"item:2026-12-17-profound-chatgpt-asks-users-a-personal-question-in-19-of-commercial","rel":"in_lane","to":"lane:aeo"}
