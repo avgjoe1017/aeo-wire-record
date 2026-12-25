@@ -41,7 +41,7 @@ claims about what is currently true, the docket, the glossary, the entities.
 Published by [Anything Engine Optimization](https://anythingengineoptimization.com/) (AEO Wire), edited by
 Joe Balewski. Rebuilt on every publish; this copy reflects the record as of
 2026-12-24.
-Counts: 650 items · 294 figures ·
+Counts: 652 items · 295 figures ·
 13 claims · 25 cases · 10 regulatory actions ·
 23 terms · 25 entities.
 
